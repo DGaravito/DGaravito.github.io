@@ -7,10 +7,16 @@
     <title>People · David M. N. Garavito</title>
     <meta name="description" content="Collaborators of David M. N. Garavito.">
     <link rel="icon" href="assets/icon.ico">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
-    <link rel="stylesheet" href="css/main.css">
+    <link rel="canonical" href="https://dgaravito.github.io/col.html">
+    <meta property="og:url" content="https://dgaravito.github.io/col.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="People · David M. N. Garavito">
+    <meta property="og:description" content="Collaborators of David M. N. Garavito.">
+    <meta property="og:image" content="https://dgaravito.github.io/assets/Me.jpg">
+    <meta property="og:image:alt" content="Portrait of David Garavito">
+    <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/main.js"></script>
 </head>
 
 <body>
@@ -18,8 +24,9 @@
 
     <header class="site-header">
         <div class="wrap">
-            <a class="site-title" href="index.html">David M. N. Garavito</a>
-            <nav class="site-nav" aria-label="Main">
+            <a class="site-title" href="index.html" aria-label="David M. N. Garavito, home">D<i>G</i></a>
+            <button class="menu" aria-expanded="false" aria-controls="pages" hidden>Menu <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+            <nav class="site-nav" id="pages" aria-label="Main">
                 <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="pub.html">Research</a></li>
@@ -28,10 +35,11 @@
                 <li><a href="media.html">Media</a></li>
                 </ul>
             </nav>
+            <button class="theme" aria-label="Dark mode" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 13.2A9 9 0 0 1 10.8 3 9 9 0 1 0 21 13.2Z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></button>
         </div>
     </header>
 
-    <main id="main" class="wrap">
+    <main class="wrap col" id="main" tabindex="-1">
         <header class="page-intro">
             <h1>Collaborators</h1>
             <p>Mentors and colleagues I work with.</p>
@@ -63,7 +71,7 @@
             <p><a href="https://copyleft.org/"><span class="copyleft" aria-hidden="true">©</span> Copyleft</a> 2026 David Garavito</p>
             <ul aria-label="Contact">
                 <li><a href="assets/Garavito_CV.pdf">CV (PDF)</a></li>
-                <li><a href="mailto:garavito@uw.edu">Email</a></li>
+                <li><a href="mailto:garavito@uw.edu">garavito@uw.edu</a></li>
                 <li><a rel="me" href="https://linktr.ee/DGaravito">Linktree</a></li>
             </ul>
         </div>

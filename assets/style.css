@@ -1,0 +1,210 @@
+/* Local fonts and system defaults */
+@font-face {
+  font-family: Newsreader;
+  src: url("fonts/newsreader.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: Newsreader;
+  src: url("fonts/newsreader-italic.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/instrument-sans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --paper: #fcfbf8;
+  --ink: #221f27;
+  --secondary: #5c5763;
+  --rule: #dbd8d5;
+  --purple: #4b2e83;
+  --sans: "Instrument Sans", system-ui, sans-serif;
+  --serif: Newsreader, Georgia, serif;
+  --gap: clamp(1.25rem, 5vw, 4rem);
+  scroll-padding-top: 7rem;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #1b1920;
+  --ink: #f5f0ea;
+  --secondary: #c0bbc6;
+  --rule: #413d48;
+  --purple: #cdb8ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --paper: #1b1920;
+    --ink: #f5f0ea;
+    --secondary: #c0bbc6;
+    --rule: #413d48;
+    --purple: #cdb8ff;
+  }
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  margin: 0;
+  font: 400 1.235rem/1.59 var(--serif);
+  -webkit-text-size-adjust: 100%;
+  overflow-wrap: break-word;
+}
+.wrap { width: min(61rem, 100% - 2 * var(--gap)); margin-inline: auto }
+img { display: block; width: 100%; height: auto }
+svg {
+  flex: none; width: 1.18em; height: 1.18em; fill: none; stroke: currentColor;
+  stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;
+}
+button, input { font: inherit; color: inherit; background: none; border: none }
+button { min-width: 44px; min-height: 44px; cursor: pointer; padding: 0 }
+a { color: var(--purple); text-decoration-thickness: 1px; text-underline-offset: .19em }
+a:hover { text-decoration-thickness: 2px }
+:focus-visible { outline: 2px solid var(--purple); outline-offset: 5px }
+main:focus { outline: none }
+h1, h2, h3, p, ul, ol { margin: 0 }
+ul, ol { list-style: none; padding: 0 }
+p { text-wrap: pretty }
+p + p { margin-top: 1em }
+h1, h2, h3 { font-weight: 500; line-height: 1.12; letter-spacing: -.025em }
+h1 { font-size: clamp(3.1rem, 6.3vw, 4.9rem); letter-spacing: -.045em }
+h2 { font-size: 2rem }
+h3 { font-size: 1.55rem }
+.visually-hidden, .skip-link:not(:focus) {
+  position: absolute; width: 1px; height: 1px;
+  clip-path: inset(50%); white-space: nowrap; overflow: hidden;
+}
+.skip-link:focus { position: fixed; z-index: 10; top: 1rem; left: 1rem; padding: .5rem; background: var(--paper) }
+
+/* Navigation */
+.site-header {
+  position: sticky; top: 0; z-index: 5;
+  background: var(--paper); border-bottom: 1px solid var(--rule);
+  font: 500 .97rem/1.4 var(--sans);
+}
+.site-header .wrap, .site-nav ul, .theme, .menu, .contact, .contact a, .more, .site-footer .wrap,
+.site-footer ul, .jump { display: flex; align-items: center }
+.site-header .wrap { min-height: 5.1rem; gap: 2rem }
+.site-header a { text-decoration: none; color: inherit }
+.site-header .site-title { margin-right: auto; font: 550 2.3rem/1 var(--serif); color: var(--purple) }
+.site-title i { margin-left: -.17em; position: relative; top: .18em; font-weight: 450 }
+.site-nav ul { gap: clamp(1.1rem, 2.9vw, 2.4rem) }
+.site-nav a { display: block; padding: .7rem 0 }
+.site-nav a[aria-current], .site-nav a:hover, button:hover { color: var(--purple) }
+.site-nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .55em }
+.theme { justify-content: center; margin-right: -.7rem; font-size: 1.03rem }
+.theme[aria-pressed="false"] svg:last-child, .theme[aria-pressed="true"] svg:first-child, .menu { display: none }
+
+/* Profile and biography */
+.profile {
+  display: grid; grid-template-columns: minmax(0, 1fr) 29%;
+  align-items: center; gap: 2rem; padding: clamp(3rem, 6.1vw, 5.4rem) 0;
+}
+.portrait { grid-area: 1 / 2; border-radius: 50% }
+.portrait img { aspect-ratio: 1; object-fit: cover; border-radius: inherit }
+.profile h1 { line-height: 1.01; font-weight: 450; font-size: clamp(3rem, 6.85vw, 4.95rem) }
+.profile h1 span { font: 500 .27em/1 var(--sans); letter-spacing: 0; white-space: nowrap; color: var(--secondary) }
+.appointment { margin-top: 1.1rem; font: 500 1.16rem/1.53 var(--sans) }
+.appointment a { color: var(--secondary); font-weight: 400; text-decoration: none }
+.appointment a:hover { text-decoration: underline }
+.contact, .more, .jump { font: 600 .98rem/1.45 var(--sans); flex-wrap: wrap; gap: .45rem 1.6rem }
+.contact { margin-top: 1.55rem }
+.contact a, .more { gap: .5rem; text-decoration: none; padding-block: .4rem }
+.contact a:hover, .more:hover { text-decoration: underline }
+.contact li:last-child svg { width: .95em }
+.more { width: fit-content; margin-top: 1.1rem }
+.lead { font-size: clamp(1.65rem, 2.65vw, 2.06rem); letter-spacing: -.02em; line-height: 1.25; text-wrap: balance }
+.row, .person {
+  display: grid; grid-template-columns: 23% minmax(0, 1fr);
+  gap: 6%; border-top: 1px solid var(--rule); padding-block: clamp(2rem, 4.3vw, 3.5rem);
+}
+.row > div, .person > div { max-width: 42rem }
+.row > h2 {
+  font: 600 .845rem/1.55 var(--sans); text-transform: uppercase;
+  letter-spacing: .105em; color: var(--purple); padding-top: .28rem; text-wrap: balance;
+}
+.page-intro { padding: 4.5rem 0 2.7rem }
+.page-intro > p { color: var(--secondary); margin-top: .5rem }
+.person img { border-radius: 3px }
+.affiliation, .note, .authors, .entry-meta, .status, .venue {
+  font: 400 .97rem/1.55 var(--sans); color: var(--secondary);
+}
+.affiliation { font-weight: 500; margin-top: .5rem }
+.jump { margin-top: 1.2rem }
+.teaching h3 { margin-top: 2rem; margin-bottom: .75rem }
+.teaching li + li { margin-top: .75rem }
+.teaching .cite-list li + li { margin-top: 1.4rem }
+.entry-meta, .entry-title { display: block }
+.entry-title, .pub h3 { font: 500 1.5rem/1.28 var(--serif); letter-spacing: -.012em }
+.entry-title { margin-top: .35rem }
+.entry-title, .pub h3 a { text-decoration: none }
+.entry-title:hover, .pub h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px }
+.entry-list li + li, .pub li + li {
+  margin-top: 1.55rem; padding-top: 1.55rem; border-top: 1px solid var(--rule);
+}
+.pub .cite-list li:first-child, .pub .cite-list li:nth-child(1 of :not([hidden])) {
+  border: 0; margin: 0; padding: 0;
+}
+.pub h3 cite { font-style: normal }
+.authors { margin-top: .45rem }
+.me { font-weight: 600; color: var(--ink) }
+.venue { margin-top: .22rem; font-size: .91rem }
+.venue .small-caps { font-style: italic }
+.search { position: relative; margin-top: 1.6rem; max-width: 33rem; font: 400 1rem/1.5 var(--sans) }
+.search label { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); display: flex }
+.search input { width: 100%; border: 1px solid var(--secondary); border-radius: .32rem; padding: .78rem 1rem .78rem 2.85rem }
+.search input::placeholder { color: var(--secondary); opacity: 1 }
+.status:empty { display: none }
+.site-footer { border-top: 1px solid var(--rule); font: 400 .915rem/1.6 var(--sans); color: var(--secondary) }
+.site-footer .wrap { justify-content: space-between; padding: 2rem 0; gap: .85rem; flex-wrap: wrap }
+.site-footer ul { gap: .75rem 1.3rem; flex-wrap: wrap }
+.site-footer p a { color: inherit }
+.copyleft { display: inline-block; transform: scaleX(-1) }
+@media (max-width: 48rem) {
+  .site-header .wrap { min-height: 4.25rem; flex-wrap: wrap; gap: 0 1rem }
+  .menu { display: flex; gap: .55rem }
+  .site-nav { order: 4; width: 100%; padding: 0 0 .85rem }
+  .site-nav ul { flex-wrap: wrap; gap: 0 1.25rem }
+  .menu[aria-expanded="false"]:not([hidden]) + nav { display: none }
+  .menu:not([hidden]) + nav ul { display: block }
+  .profile { grid-template-columns: minmax(0, 1fr) 26%; gap: 1rem }
+  .profile h1 { font-size: 6.5vw }
+  .appointment { font-size: 1rem }
+  .contact { gap: .15rem 1rem; font-size: .92rem }
+  .row, .person { grid-template-columns: minmax(0, 1fr); gap: 1.25rem }
+  .person img { width: 10rem }
+  .page-intro { padding: 3rem 0 2rem }
+  .row > h2 { padding: 0 }
+  body { font-size: 1.16rem }
+}
+@media (max-width: 38rem) {
+  .profile { display: flex; flex-direction: column; align-items: flex-start; gap: 1.75rem; padding: 2.25rem 0 }
+  .portrait { width: clamp(7.4rem, 34vw, 10rem) }
+  .profile h1 { font-size: clamp(2.35rem, 11.3vw, 4rem) }
+  .profile h1 span { font-size: max(.27em, .8rem) }
+  .appointment { margin-top: .85rem }
+  .contact { margin-top: 1rem }
+  .entry-title, .pub h3 { font-size: 1.35rem }
+  .jump { gap: .7rem 1.2rem }
+}
+@media print {
+  :root, :root[data-theme] { --paper: white; --ink: black; --purple: black; --secondary: #333; --rule: #aaa; color-scheme: light }
+  body { font-size: 11pt }
+  .site-header, .skip-link, .theme, .search, .jump, .more, .status { display: none }
+  .wrap { width: 100% }
+  .profile, .page-intro, .row, .person { padding-block: 1rem }
+  .profile h1, h1 { font-size: 32pt }
+  .row { display: block }
+  .row h2 { margin-bottom: .6rem }
+  li, .profile { break-inside: avoid }
+  h1, h2, h3 { break-after: avoid }
+  a { text-decoration: none }
+}

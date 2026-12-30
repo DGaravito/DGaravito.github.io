@@ -7,10 +7,16 @@
     <title>David M. N. Garavito</title>
     <meta name="description" content="David M. N. Garavito, J.D., Ph.D. — Judson Falknor Professor of Law at the University of Washington School of Law.">
     <link rel="icon" href="assets/icon.ico">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
-    <link rel="stylesheet" href="css/main.css">
+    <link rel="canonical" href="https://dgaravito.github.io/">
+    <meta property="og:url" content="https://dgaravito.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="David M. N. Garavito">
+    <meta property="og:description" content="David M. N. Garavito, J.D., Ph.D. — Judson Falknor Professor of Law at the University of Washington School of Law.">
+    <meta property="og:image" content="https://dgaravito.github.io/assets/Me.jpg">
+    <meta property="og:image:alt" content="Portrait of David Garavito">
+    <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/main.js"></script>
 </head>
 
 <body>
@@ -18,8 +24,9 @@
 
     <header class="site-header">
         <div class="wrap">
-            <a class="site-title" href="index.html">David M. N. Garavito</a>
-            <nav class="site-nav" aria-label="Main">
+            <a class="site-title" href="index.html" aria-label="David M. N. Garavito, home">D<i>G</i></a>
+            <button class="menu" aria-expanded="false" aria-controls="pages" hidden>Menu <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+            <nav class="site-nav" id="pages" aria-label="Main">
                 <ul>
                 <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="pub.html">Research</a></li>
@@ -28,38 +35,58 @@
                 <li><a href="media.html">Media</a></li>
                 </ul>
             </nav>
+            <button class="theme" aria-label="Dark mode" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 13.2A9 9 0 0 1 10.8 3 9 9 0 1 0 21 13.2Z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></button>
         </div>
     </header>
 
-    <main id="main" class="wrap">
-        <section class="hero" aria-labelledby="name">
-            <img class="portrait" src="assets/Me.jpg" alt="Portrait of David Garavito" width="621" height="590">
+    <main class="wrap index" id="main" tabindex="-1">
+        <section class="profile" aria-labelledby="name">
+            <a class="portrait" href="https://www.law.uw.edu/directory/faculty/garavito-david" aria-label="David Garavito’s UW faculty profile">
+                <img src="assets/Me.jpg" alt="David Garavito" width="621" height="590">
+            </a>
             <div>
-                <h1 id="name">David Michael Nolta Garavito, <span class="small-caps">J.D., Ph.D.</span></h1>
-                <p class="role">Judson Falknor Professor of Law, University of Washington School of Law</p>
+                <h1 id="name">David Michael<br>Nolta Garavito <span>J.D., Ph.D.</span></h1>
+                <p class="appointment">Judson Falknor Professor of Law<br>
+                    <a href="https://www.law.uw.edu/">University of Washington School of Law</a>
+                </p>
+                <ul class="contact" id="contact" aria-label="Contact and profile">
+                    <li><a href="mailto:garavito@uw.edu"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a></li>
+                    <li><a href="assets/Garavito_CV.pdf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h5"/></svg>Curriculum vitae<span class="visually-hidden"> (PDF)</span></a></li>
+                    <li><a href="https://www.law.uw.edu/directory/faculty/garavito-david">UW profile <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
+                </ul>
             </div>
         </section>
 
-        <p class="lead">I study judgment and decision making in legal and public health contexts, drawing on criminal law and procedure, developmental cognition, and neuroscience.</p>
-
-        <p>I am the Judson Falknor Professor of Law at the <a href="https://www.law.uw.edu/">University of Washington School of Law</a>. I received my M.A. and Ph.D. in Human Development from <a href="https://www.cornell.edu/">Cornell University</a> as part of <a href="https://www.human.cornell.edu/hd/research/labs/lrdm/home">Valerie Reyna’s Laboratory for Rational Decision Making</a>, and a J.D. from <a href="https://www.lawschool.cornell.edu">Cornell Law School</a>. I completed my post-doctoral training as an Interprofessional Polytrauma &amp; Traumatic Brain Injury Rehabilitation Research Fellow for the Department of Veterans Affairs under the supervision of <a href="https://rampages.us/dnlvcu/">Jim Bjork</a>.</p>
-
-        <h2>Research</h2>
-        <p>My research examines the perception of risks and decision making within various contexts (parole outcomes, sports, substance use, vaccination, etc.) and the cognitive and neural effects of concussive and sub-concussive injuries. I also conduct research on memory across the lifespan to evaluate susceptibility to semantic false memories, and I am using advanced theory-based models of human memory to detect the development and progression of possible neurodegenerative diseases in at-risk populations.</p>
-
-        <h2>Law &amp; policy</h2>
-        <p>As a graduate of Cornell Law School and a New York attorney, my legal experience has provided me with the insight to write on legal and policy matters. My interests relate to criminal law and procedure, human development, race and socioeconomic status, and the application of psychology and neuroscience. I have published work in the <cite>Cornell Journal of Law &amp; Public Policy</cite> and the <cite>American Criminal Law Review</cite> on such topics, and I am currently writing several manuscripts on contemporary issues in law and technology, specifically as they relate to privacy or human development.</p>
-
-        <h2>Software</h2>
-        <p>I develop Python-based programs, the best example of which is <a href="https://github.com/DGaravito/TaskMaster">TaskMaster</a>, a free and open-source application that runs many common behavioral research tasks on Mac, Windows, and Linux computers.</p>
-
-        <h2 id="contact">Contact</h2>
-        <ul class="contact-links" aria-labelledby="contact">
-            <li><a class="button" href="mailto:garavito@uw.edu"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>garavito@uw.edu</a></li>
-            <li><a class="button" href="assets/Garavito_CV.pdf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>Curriculum vitae <span class="visually-hidden">(PDF)</span></a></li>
-            <li><a class="button" rel="me" href="https://www.law.uw.edu/directory/faculty/garavito-david"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg>UW faculty page</a></li>
-            <li><a class="button" rel="me" href="https://linktr.ee/DGaravito"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>Linktree</a></li>
-        </ul>
+        <section class="row" aria-labelledby="research">
+            <h2 id="research">Research</h2>
+            <div>
+                <p class="lead">I study how people judge risk and make decisions in law and public health.</p>
+                <p>My research spans parole decisions, sports, substance use, and vaccination. I also study how concussive and subconcussive impacts affect the brain and cognition.</p>
+                <p>I study how susceptibility to semantic false memories changes across the lifespan. I also use models of human memory to look for early signs of neurodegenerative disease and track its progression in people at risk.</p>
+                <a class="more" href="pub.html">Publications and working papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+            </div>
+        </section>
+        <section class="row" aria-labelledby="policy">
+            <h2 id="policy">Law &amp; policy</h2>
+            <div>
+                <p>As a New York attorney, I bring a legal perspective to questions about human development, race, and socioeconomic status. My writing explores how psychology and neuroscience can inform criminal law and procedure.</p>
+                <p>My work has appeared in the <cite>Cornell Journal of Law &amp; Public Policy</cite> and the <cite>American Criminal Law Review</cite>. I’m currently writing about how technology affects privacy and human development.</p>
+                <a class="more" href="pub.html#law">Law review articles <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+            </div>
+        </section>
+        <section class="row" aria-labelledby="software">
+            <h2 id="software">Software</h2>
+            <div>
+                <p>I developed <a href="https://github.com/DGaravito/TaskMaster">TaskMaster</a>, a free, open-source Python application for running behavioral research tasks on macOS, Windows, and Linux.</p>
+            </div>
+        </section>
+        <section class="row" aria-labelledby="training">
+            <h2 id="training">Training</h2>
+            <div>
+                <p>I earned my J.D. from <a href="https://www.lawschool.cornell.edu">Cornell Law School</a> and my M.A. and Ph.D. in Human Development from <a href="https://www.cornell.edu/">Cornell University</a>, where I worked in <a href="https://www.human.cornell.edu/hd/research/labs/lrdm/home">Valerie Reyna’s Laboratory for Rational Decision Making</a>.</p>
+                <p>I completed my postdoctoral training at the Department of Veterans Affairs as an Interprofessional Polytrauma &amp; Traumatic Brain Injury Rehabilitation Research Fellow under the supervision of <a href="https://rampages.us/dnlvcu/">Jim Bjork</a>.</p>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
@@ -67,7 +94,7 @@
             <p><a href="https://copyleft.org/"><span class="copyleft" aria-hidden="true">©</span> Copyleft</a> 2026 David Garavito</p>
             <ul aria-label="Contact">
                 <li><a href="assets/Garavito_CV.pdf">CV (PDF)</a></li>
-                <li><a href="mailto:garavito@uw.edu">Email</a></li>
+                <li><a href="mailto:garavito@uw.edu">garavito@uw.edu</a></li>
                 <li><a rel="me" href="https://linktr.ee/DGaravito">Linktree</a></li>
             </ul>
         </div>

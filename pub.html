@@ -7,10 +7,16 @@
     <title>Research · David M. N. Garavito</title>
     <meta name="description" content="Publications and working papers by David M. N. Garavito.">
     <link rel="icon" href="assets/icon.ico">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
-    <link rel="stylesheet" href="css/main.css">
+    <link rel="canonical" href="https://dgaravito.github.io/pub.html">
+    <meta property="og:url" content="https://dgaravito.github.io/pub.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Research · David M. N. Garavito">
+    <meta property="og:description" content="Publications and working papers by David M. N. Garavito.">
+    <meta property="og:image" content="https://dgaravito.github.io/assets/Me.jpg">
+    <meta property="og:image:alt" content="Portrait of David Garavito">
+    <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/main.js"></script>
 </head>
 
 <body>
@@ -18,8 +24,9 @@
 
     <header class="site-header">
         <div class="wrap">
-            <a class="site-title" href="index.html">David M. N. Garavito</a>
-            <nav class="site-nav" aria-label="Main">
+            <a class="site-title" href="index.html" aria-label="David M. N. Garavito, home">D<i>G</i></a>
+            <button class="menu" aria-expanded="false" aria-controls="pages" hidden>Menu <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+            <nav class="site-nav" id="pages" aria-label="Main">
                 <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="pub.html" aria-current="page">Research</a></li>
@@ -28,59 +35,158 @@
                 <li><a href="media.html">Media</a></li>
                 </ul>
             </nav>
+            <button class="theme" aria-label="Dark mode" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 13.2A9 9 0 0 1 10.8 3 9 9 0 1 0 21 13.2Z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></button>
         </div>
     </header>
 
-    <main id="main" class="wrap">
+    <main class="wrap pub" id="main" tabindex="-1">
         <header class="page-intro">
             <h1>Research</h1>
-            <p>Law review articles, peer-reviewed journal articles, and book chapters. <span class="note">An asterisk (*) denotes a student co-author.</span></p>
+            <p class="note">An asterisk (*) marks a student co-author.</p>
+            <div class="search" hidden>
+                <label for="query"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span class="visually-hidden">Search by title, author, journal, or year</span></label>
+                <input type="search" id="query" placeholder="Title, author, journal, or year">
+            </div>
+            <p role="status" class="status"></p>
         </header>
 
-        <section aria-labelledby="working">
+        <section class="row" aria-labelledby="working">
             <h2 id="working">Selected working papers</h2>
+            <div>
             <ol class="cite-list">
-                <li><span class="me">David M. N. Garavito</span>, <cite>The Wolf of Park Place: Unregulated Digital Marketplaces, Gambling, and the Dangers of Both to Child Development</cite>.</li>
-                <li><span class="me">David M. N. Garavito</span>, Stacey Chen*, &amp; Valerie Reyna, <cite>Tentative Testing: Applying Fuzzy-Trace Theory to Sexually Transmitted Infection Testing Decisions in Adolescents and Young Adults</cite>.</li>
-                <li><span class="me">David M. N. Garavito</span>, Valerie F. Reyna, Pratik Vadlamudi*, &amp; Win L. Chong, <cite>Susceptibility to False Memories for Stereotypes and Frequencies Across Cultures in Younger and Older Adults</cite>.</li>
+                <li>
+                    <h3><cite>The Wolf of Park Place: Unregulated Digital Marketplaces, Gambling, and the Dangers of Both to Child Development</cite></h3>
+                    <p class="authors"><span class="me">David M. N. Garavito</span></p>
+                </li>
+                <li>
+                    <h3><cite>Tentative Testing: Applying Fuzzy-Trace Theory to Sexually Transmitted Infection Testing Decisions in Adolescents and Young Adults</cite></h3>
+                    <p class="authors"><span class="me">David M. N. Garavito</span>, Stacey Chen*, &amp; Valerie Reyna</p>
+                </li>
+                <li>
+                    <h3><cite>Susceptibility to False Memories for Stereotypes and Frequencies Across Cultures in Younger and Older Adults</cite></h3>
+                    <p class="authors"><span class="me">David M. N. Garavito</span>, Valerie F. Reyna, Pratik Vadlamudi*, &amp; Win L. Chong</p>
+                </li>
             </ol>
+            </div>
         </section>
 
-        <section aria-labelledby="law">
+        <section class="row" aria-labelledby="law">
             <h2 id="law">Law review publications</h2>
+            <div>
             <ol class="cite-list">
-                <li><span class="me">David M. N. Garavito</span>, Amelia C. Hritz, &amp; John H. Blume, <a href="https://sclawreview.org/article/the-youth-tax-in-parole-hearings/"><cite>The Youth Tax in Parole Hearings</cite></a>, 75 <span class="small-caps">S.C. L. Rev.</span> 841 (2024).</li>
-                <li><span class="me">David M. N. Garavito</span>, Amelia C. Hritz, &amp; John H. Blume, <a href="https://scholarship.law.upenn.edu/cgi/viewcontent.cgi?article=1293&amp;context=jlasc"><cite>Caged Birds and Those That Hear Their Songs: Effects of Race and Sex in South Carolina Parole Hearings</cite></a>, 27 <span class="small-caps">U. Pa. J.L. &amp; Soc. Change</span> 99 (2024).</li>
-                <li><span class="me">David M. N. Garavito</span> &amp; Mary K. Koch, <a href="https://www.law.georgetown.edu/american-criminal-law-review/in-print/volume-60-number-1-winter-2023/coming-of-age-in-the-eyes-of-the-law-the-conflict-between-miranda-j-d-b-and-puberty/"><cite>Coming of Age in the Eyes of the Law: The Conflict Between <i>Miranda</i>, <i>J.D.B.</i>, and Puberty</cite></a>, 60 <span class="small-caps">Amer. Crim. L. Rev.</span> 1 (2023).</li>
-                <li><span class="me">David M. N. Garavito</span>, <a href="https://www.lawschool.cornell.edu/research/JLPP/upload/Garavito-note-final.pdf"><cite>Note: The Prisoner’s Dementia: Ethical and Legal Issues Regarding Dementia and Healthcare in Prison</cite></a>, 29 <span class="small-caps">Cornell J.L. &amp; Pub. Pol’y</span> 211 (2019).</li>
+                <li>
+                    <h3><a href="https://sclawreview.org/article/the-youth-tax-in-parole-hearings/"><cite>The Youth Tax in Parole Hearings</cite></a></h3>
+                    <p class="authors"><span class="me">David M. N. Garavito</span>, Amelia C. Hritz, &amp; John H. Blume</p>
+                    <p class="venue">75 <span class="small-caps">S.C. L. Rev.</span> 841 (2024)</p>
+                </li>
+                <li>
+                    <h3><a href="https://scholarship.law.upenn.edu/cgi/viewcontent.cgi?article=1293&amp;context=jlasc"><cite>Caged Birds and Those That Hear Their Songs: Effects of Race and Sex in South Carolina Parole Hearings</cite></a></h3>
+                    <p class="authors"><span class="me">David M. N. Garavito</span>, Amelia C. Hritz, &amp; John H. Blume</p>
+                    <p class="venue">27 <span class="small-caps">U. Pa. J.L. &amp; Soc. Change</span> 99 (2024)</p>
+                </li>
+                <li>
+                    <h3><a href="https://www.law.georgetown.edu/american-criminal-law-review/in-print/volume-60-number-1-winter-2023/coming-of-age-in-the-eyes-of-the-law-the-conflict-between-miranda-j-d-b-and-puberty/"><cite>Coming of Age in the Eyes of the Law: The Conflict Between <i>Miranda</i>, <i>J.D.B.</i>, and Puberty</cite></a></h3>
+                    <p class="authors"><span class="me">David M. N. Garavito</span> &amp; Mary K. Koch</p>
+                    <p class="venue">60 <span class="small-caps">Amer. Crim. L. Rev.</span> 1 (2023)</p>
+                </li>
+                <li>
+                    <h3><a href="https://www.lawschool.cornell.edu/research/JLPP/upload/Garavito-note-final.pdf"><cite>Note: The Prisoner’s Dementia: Ethical and Legal Issues Regarding Dementia and Healthcare in Prison</cite></a></h3>
+                    <p class="authors"><span class="me">David M. N. Garavito</span></p>
+                    <p class="venue">29 <span class="small-caps">Cornell J.L. &amp; Pub. Pol’y</span> 211 (2019)</p>
+                </li>
             </ol>
+            </div>
         </section>
 
-        <section aria-labelledby="journals">
+        <section class="row" aria-labelledby="journals">
             <h2 id="journals">Peer-reviewed journal articles</h2>
+            <div>
             <ol class="cite-list">
-                <li>Valerie F. Reyna, Sarah M. Edelson, <span class="me">David M. N. Garavito</span>, Michelle Galindez, Aadya Singh, Julia Fan, &amp; Jiwoo Suh, <a href="https://www.mdpi.com/2076-328X/15/12/1645"><cite>Testing Competing Predictions for College Students’ Risk Taking Involving COVID-19</cite></a>, 15 <span class="small-caps">Behav. Sci.</span> 1645 (2025).</li>
-                <li>Sarah M. Edelson, Valerie F. Reyna, Bridget B. Hayes, &amp; <span class="me">David M. N. Garavito</span>, <a href="https://psycnet.apa.org/record/2024-79363-001"><cite>Dual-systems and Fuzzy-trace Theory Predictions of COVID-19 Risk Taking in Young Adults</cite></a>, 11 <span class="small-caps">Decision</span> 355 (2024).</li>
-                <li>James M. Bjork, Chelsea S. Rooney, Lisa K. Straub, <span class="me">David M. N. Garavito</span>, &amp; Andrew Westbrook, <a href="https://pubmed.ncbi.nlm.nih.gov/36335888/"><cite>Cognitive Effort Preference in Veterans with Suicide Attempt Histories: A Preliminary Study</cite></a>, 231 <span class="small-caps">Acta Psychologica</span> 103788 (2023).</li>
-                <li>Valerie F. Reyna, Sarah M. Edelson, Bridget B. Hayes, &amp; <span class="me">David M. N. Garavito</span>, <a href="https://pubmed.ncbi.nlm.nih.gov/35735225/"><cite>Supporting Health and Medical Decision-Making: Findings and Insights From Fuzzy-Trace Theory</cite></a>, 42 <span class="small-caps">Med. Decision Making</span> 741 (2022).</li>
-                <li><span class="me">David M. N. Garavito</span> &amp; James M. Bjork, <a href="https://pubmed.ncbi.nlm.nih.gov/35819091/"><cite>Impulsivity and Reflective Thinking in Veterans Seeking Care for Substance Use Disorder</cite></a>, 57 <span class="small-caps">Substance Use &amp; Misuse</span> 1563 (2022).</li>
-                <li>Valerie P. Hans, Krystia Reed, Valerie F. Reyna, <span class="me">David M. N. Garavito</span>, &amp; Rebecca K. Helm, <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4084785"><cite>Guiding Jurors on Damage Award Decisions: Experimental Investigations of Approaches Based on Theory and Practice</cite></a>, 28 <span class="small-caps">Psychol. Pub. Pol’y &amp; L.</span> 188 (2021).</li>
-                <li>Peter T. Ajayi*, <span class="me">David M. N. Garavito</span>, &amp; Valerie F. Reyna, <a href="https://onlinelibrary.wiley.com/doi/10.1002/bdm.2235"><cite>Socioeconomic Status and Concussion Reporting: The Distinct and Mediating Roles of Gist Processing, Knowledge, and Attitudes</cite></a>, 34 <span class="small-caps">J. Behav. Decision Making</span> 639 (2021).</li>
-                <li><span class="me">David M. N. Garavito</span>, Valerie F. Reyna, Joseph E. DeTello*, Bailey R. Landow*, &amp; Lindsay M. Tarpinian*, <a href="https://onlinelibrary.wiley.com/doi/epdf/10.1002/acp.3734"><cite>Intentions to Report Concussion Symptoms in Nonprofessional Athletes: A Fuzzy-Trace Theory Approach</cite></a>, 35 <span class="small-caps">Applied Cognitive Psychol.</span> 26 (2020).</li>
-                <li><span class="me">David M. N. Garavito</span>, Valerie F. Reyna, &amp; Joseph E. DeTello*, <a href="https://onlinelibrary.wiley.com/doi/epdf/10.1002/acp.3481"><cite>A Concussion by Any Other Name: Differences in Willingness to Take Risks by Label and Participation in Sports</cite></a>, 33 <span class="small-caps">Applied Cognitive Psychol.</span> 646 (2019).</li>
+                <li>
+                    <h3><a href="https://www.mdpi.com/2076-328X/15/12/1645"><cite>Testing Competing Predictions for College Students’ Risk Taking Involving COVID-19</cite></a></h3>
+                    <p class="authors">Valerie F. Reyna, Sarah M. Edelson, <span class="me">David M. N. Garavito</span>, Michelle Galindez, Aadya Singh, Julia Fan, &amp; Jiwoo Suh</p>
+                    <p class="venue">15 <span class="small-caps">Behav. Sci.</span> 1645 (2025)</p>
+                </li>
+                <li>
+                    <h3><a href="https://psycnet.apa.org/record/2024-79363-001"><cite>Dual-systems and Fuzzy-trace Theory Predictions of COVID-19 Risk Taking in Young Adults</cite></a></h3>
+                    <p class="authors">Sarah M. Edelson, Valerie F. Reyna, Bridget B. Hayes, &amp; <span class="me">David M. N. Garavito</span></p>
+                    <p class="venue">11 <span class="small-caps">Decision</span> 355 (2024)</p>
+                </li>
+                <li>
+                    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/36335888/"><cite>Cognitive Effort Preference in Veterans with Suicide Attempt Histories: A Preliminary Study</cite></a></h3>
+                    <p class="authors">James M. Bjork, Chelsea S. Rooney, Lisa K. Straub, <span class="me">David M. N. Garavito</span>, &amp; Andrew Westbrook</p>
+                    <p class="venue">231 <span class="small-caps">Acta Psychologica</span> 103788 (2023)</p>
+                </li>
+                <li>
+                    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/35735225/"><cite>Supporting Health and Medical Decision-Making: Findings and Insights From Fuzzy-Trace Theory</cite></a></h3>
+                    <p class="authors">Valerie F. Reyna, Sarah M. Edelson, Bridget B. Hayes, &amp; <span class="me">David M. N. Garavito</span></p>
+                    <p class="venue">42 <span class="small-caps">Med. Decision Making</span> 741 (2022)</p>
+                </li>
+                <li>
+                    <h3><a href="https://pubmed.ncbi.nlm.nih.gov/35819091/"><cite>Impulsivity and Reflective Thinking in Veterans Seeking Care for Substance Use Disorder</cite></a></h3>
+                    <p class="authors"><span class="me">David M. N. Garavito</span> &amp; James M. Bjork</p>
+                    <p class="venue">57 <span class="small-caps">Substance Use &amp; Misuse</span> 1563 (2022)</p>
+                </li>
+                <li>
+                    <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4084785"><cite>Guiding Jurors on Damage Award Decisions: Experimental Investigations of Approaches Based on Theory and Practice</cite></a></h3>
+                    <p class="authors">Valerie P. Hans, Krystia Reed, Valerie F. Reyna, <span class="me">David M. N. Garavito</span>, &amp; Rebecca K. Helm</p>
+                    <p class="venue">28 <span class="small-caps">Psychol. Pub. Pol’y &amp; L.</span> 188 (2021)</p>
+                </li>
+                <li>
+                    <h3><a href="https://onlinelibrary.wiley.com/doi/10.1002/bdm.2235"><cite>Socioeconomic Status and Concussion Reporting: The Distinct and Mediating Roles of Gist Processing, Knowledge, and Attitudes</cite></a></h3>
+                    <p class="authors">Peter T. Ajayi*, <span class="me">David M. N. Garavito</span>, &amp; Valerie F. Reyna</p>
+                    <p class="venue">34 <span class="small-caps">J. Behav. Decision Making</span> 639 (2021)</p>
+                </li>
+                <li>
+                    <h3><a href="https://onlinelibrary.wiley.com/doi/epdf/10.1002/acp.3734"><cite>Intentions to Report Concussion Symptoms in Nonprofessional Athletes: A Fuzzy-Trace Theory Approach</cite></a></h3>
+                    <p class="authors"><span class="me">David M. N. Garavito</span>, Valerie F. Reyna, Joseph E. DeTello*, Bailey R. Landow*, &amp; Lindsay M. Tarpinian*</p>
+                    <p class="venue">35 <span class="small-caps">Applied Cognitive Psychol.</span> 26 (2020)</p>
+                </li>
+                <li>
+                    <h3><a href="https://onlinelibrary.wiley.com/doi/epdf/10.1002/acp.3481"><cite>A Concussion by Any Other Name: Differences in Willingness to Take Risks by Label and Participation in Sports</cite></a></h3>
+                    <p class="authors"><span class="me">David M. N. Garavito</span>, Valerie F. Reyna, &amp; Joseph E. DeTello*</p>
+                    <p class="venue">33 <span class="small-caps">Applied Cognitive Psychol.</span> 646 (2019)</p>
+                </li>
             </ol>
+            </div>
         </section>
 
-        <section aria-labelledby="chapters">
+        <section class="row" aria-labelledby="chapters">
             <h2 id="chapters">Book &amp; encyclopedia chapters</h2>
+            <div>
             <ol class="cite-list">
-                <li>Julia Nolte, <span class="me">David M. N. Garavito</span>, &amp; Valerie F. Reyna, <cite>Decision Making</cite>, in <span class="small-caps">The Psychology of Human Thought</span> (R. J. Sternberg &amp; J. Funke eds., 2019).</li>
-                <li><span class="me">David M. N. Garavito</span>, Rebecca B. Weldon, &amp; Valerie F. Reyna, <cite>Fuzzy-Trace Theory: Judgments, Decisions, and Neuro-Economics</cite>, in <span class="small-caps">The Cambridge Handbook of Psychology and Economic Behavior</span> (A. Lewis ed., 2018).</li>
-                <li>Valerie F. Reyna, Shahin Rahimi-Golkhandan, <span class="me">David M. N. Garavito</span>, &amp; Rebecca K. Helm, <cite>The Fuzzy-Trace Dual-Process Model</cite>, in <span class="small-caps">Dual-Process Theory 2.0</span> (W. De Neys ed., 2017).</li>
-                <li>Shahin Rahimi-Golkhandan, <span class="me">David M. N. Garavito</span>, Bertrand B. Reyna-Brainerd, &amp; Valerie F. Reyna, <cite>A Fuzzy-Trace Theory of Risk and Time Preferences in Decision Making: Integrating Cognition and Motivation</cite>, in <span class="small-caps">Nebraska Symposium on Motivation</span> (J. Stevens ed., 2017).</li>
-                <li>Rebecca B. Weldon, Jonathan C. Corbin, <span class="me">David M. N. Garavito</span>, &amp; Valerie F. Reyna, <cite>The Gist is Sophisticated Yet Simple: Fuzzy-Trace Theory’s Developmental Approach to Individual Differences in Judgment and Decision Making</cite>, in <span class="small-caps">Individual Differences in Judgment and Decision Making from a Developmental Context</span> (M. Toplak &amp; J. Weller eds., 2016).</li>
-                <li>Alisha S. Meschkow, Julia Nolte, <span class="me">David M. N. Garavito</span>, Rebecca K. Helm, Rebecca B. Weldon, &amp; Valerie F. Reyna, <cite>Risk Taking Across the Lifespan</cite>, in <span class="small-caps">The SAGE Encyclopedia of Lifespan Human Development</span> (M. H. Bornstein ed., 2016).</li>
+                <li>
+                    <h3><cite>Decision Making</cite></h3>
+                    <p class="authors">Julia Nolte, <span class="me">David M. N. Garavito</span>, &amp; Valerie F. Reyna</p>
+                    <p class="venue"><span class="small-caps">The Psychology of Human Thought</span> (R. J. Sternberg &amp; J. Funke eds., 2019)</p>
+                </li>
+                <li>
+                    <h3><cite>Fuzzy-Trace Theory: Judgments, Decisions, and Neuro-Economics</cite></h3>
+                    <p class="authors"><span class="me">David M. N. Garavito</span>, Rebecca B. Weldon, &amp; Valerie F. Reyna</p>
+                    <p class="venue"><span class="small-caps">The Cambridge Handbook of Psychology and Economic Behavior</span> (A. Lewis ed., 2018)</p>
+                </li>
+                <li>
+                    <h3><cite>The Fuzzy-Trace Dual-Process Model</cite></h3>
+                    <p class="authors">Valerie F. Reyna, Shahin Rahimi-Golkhandan, <span class="me">David M. N. Garavito</span>, &amp; Rebecca K. Helm</p>
+                    <p class="venue"><span class="small-caps">Dual-Process Theory 2.0</span> (W. De Neys ed., 2017)</p>
+                </li>
+                <li>
+                    <h3><cite>A Fuzzy-Trace Theory of Risk and Time Preferences in Decision Making: Integrating Cognition and Motivation</cite></h3>
+                    <p class="authors">Shahin Rahimi-Golkhandan, <span class="me">David M. N. Garavito</span>, Bertrand B. Reyna-Brainerd, &amp; Valerie F. Reyna</p>
+                    <p class="venue"><span class="small-caps">Nebraska Symposium on Motivation</span> (J. Stevens ed., 2017)</p>
+                </li>
+                <li>
+                    <h3><cite>The Gist is Sophisticated Yet Simple: Fuzzy-Trace Theory’s Developmental Approach to Individual Differences in Judgment and Decision Making</cite></h3>
+                    <p class="authors">Rebecca B. Weldon, Jonathan C. Corbin, <span class="me">David M. N. Garavito</span>, &amp; Valerie F. Reyna</p>
+                    <p class="venue"><span class="small-caps">Individual Differences in Judgment and Decision Making from a Developmental Context</span> (M. Toplak &amp; J. Weller eds., 2016)</p>
+                </li>
+                <li>
+                    <h3><cite>Risk Taking Across the Lifespan</cite></h3>
+                    <p class="authors">Alisha S. Meschkow, Julia Nolte, <span class="me">David M. N. Garavito</span>, Rebecca K. Helm, Rebecca B. Weldon, &amp; Valerie F. Reyna</p>
+                    <p class="venue"><span class="small-caps">The SAGE Encyclopedia of Lifespan Human Development</span> (M. H. Bornstein ed., 2016)</p>
+                </li>
             </ol>
+            </div>
         </section>
     </main>
 
@@ -89,7 +195,7 @@
             <p><a href="https://copyleft.org/"><span class="copyleft" aria-hidden="true">©</span> Copyleft</a> 2026 David Garavito</p>
             <ul aria-label="Contact">
                 <li><a href="assets/Garavito_CV.pdf">CV (PDF)</a></li>
-                <li><a href="mailto:garavito@uw.edu">Email</a></li>
+                <li><a href="mailto:garavito@uw.edu">garavito@uw.edu</a></li>
                 <li><a rel="me" href="https://linktr.ee/DGaravito">Linktree</a></li>
             </ul>
         </div>
